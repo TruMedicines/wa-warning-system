@@ -2,7 +2,7 @@ name: Check WA weather alerts and text subscribers
 
 on:
   schedule:
-    - cron: '*/1500 * * *'   # every 1500 minutes
+    - cron: '0 0 * * *'   # every 1500 minutes
   workflow_dispatch: {}       # lets you trigger it manually from the Actions tab
 
 permissions:
